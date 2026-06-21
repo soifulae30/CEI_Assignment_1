@@ -1,0 +1,20 @@
+This assignment implements a structured data preprocessing pipeline using Python's pandas library. The project transforms a raw dataset into a clean, analysis-ready format through the following sequential steps:
+
+Step 1: Data Ingestion
+The pipeline begins by loading the raw dataset, combined_dataset.csv, into a pandas DataFrame to establish the baseline data structure.
+
+Step 2: Exploratory Data Analysis (EDA)
+Initial data exploration is conducted using core pandas attributes and methods, such as .head(), .tail(), .dtypes, and .columns. These commands are used to inspect the structure, data types, and specific information embedded within the dataset.
+
+Step 3: Missing Value Handling
+Null and missing values are addressed using a two-tiered approach. First, specific rows with missing values are dropped to streamline the dataset. For the remaining rows, any lingering missing values are imputed by filling them with the calculated mean values.
+
+Step 4: Data Filtering and Subsetting
+The dataset undergoes further refinement through targeted row and column filtering. This process allows for the isolation and extraction of specific, high-priority data points required for deeper analysis.
+
+Steps 5 & 6: Deduplication and Redundancy Removal
+Duplicate entries are identified and systematically dropped from the DataFrame. This step eliminates data redundancy and removes unnecessary noise, ensuring data integrity.
+
+Final Step: Generating the Cleaned Dataset
+All preceding modifications, filters, and cleaning operations are finalized and applied to a copy of the dataset, successfully producing the final cleaned dataset.
+
